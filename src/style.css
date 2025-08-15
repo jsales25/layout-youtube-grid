@@ -1,0 +1,66 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-family: "Roboto", sans-serif;
+}
+
+.container {
+  background-color: #f7f7f7;
+  max-width: 900px;
+  display: grid;
+  grid-template-areas: "video-em-reproducao propaganda"
+                       "video-em-reproducao videos-recomendados";
+  grid-template-columns: 543px 270px;
+  grid-template-rows: 56px 1fr;
+  gap: 20px;
+  padding: 35px;
+}
+
+.video-em-reproducao {
+  grid-area: video-em-reproducao;
+}
+
+.video-em-reproducao img {
+  margin-bottom: 12px;
+  width: 100%;
+}
+
+.views {
+  font-weight: 300;
+  font-size: 14px;
+  margin: 8px 0;
+}
+
+.bio {
+  font-weight: 300;
+  font-size: 16px;
+}
+
+.propaganda {
+  grid-area: propaganda
+}
+
+.videos-recomendados {
+  grid-area: videos-recomendados;
+}
+
+.videos-recomendados .video {
+  display: flex;
+  gap: 4px;
+  margin-bottom: 15px;
+}
+
+.titulo {
+  font-size: 14px;
+  margin-bottom: 7px;
+}
+
+p {
+  font-weight: 300;
+  font-size: 11px;
+  padding-bottom: 4px;
+}
